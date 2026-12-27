@@ -1,0 +1,2 @@
+GSoC Study Tracker
+Host all files in this folder together on an HTTPS static web host. Open index.html through the hosted URL in Chrome on Android, then menu > Add to Home screen / Install app. A local HTML file alone is not an installable APK. Progress is saved in browser local storage; clearing site data deletes it. The standalone HTML can be opened in a browser but may not support installation or persistent storage on all devices.
